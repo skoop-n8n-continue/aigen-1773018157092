@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Product Showcase</title>
+
+  <!-- Cache Busting & No Cache -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <!-- GSAP Core + Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=lux123">
+</head>
+<body>
+  <div id="scene">
+    <!-- Layer 1: Background -->
+    <div id="background"></div>
+
+    <!-- Layer 2: Ambient Atmosphere -->
+    <div id="atmosphere">
+      <div class="light-beam"></div>
+      <div class="light-beam"></div>
+    </div>
+
+    <!-- Layer 3: Dynamic Content -->
+    <div id="products-container"></div>
+
+    <!-- Layer 4: Foreground Overlay -->
+    <div id="foreground-layer"></div>
+  </div>
+
+  <script src="animation.js?v=lux123"></script>
+</body>
+</html>
